@@ -6,7 +6,7 @@
 
 // install zeromq and cppzmq package
 // -lzmq flag may be needed and -lsodium
-// g++ client.cpp -lzmq -lsodium -o client
+// g++ Client.cpp -lzmq -lsodium -o client
 
 int modularExp(int base, int exp, int mod)
 {
